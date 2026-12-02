@@ -19,7 +19,7 @@ const { work } = cv;
             : lang === "en"
               ? "Present"
               : "Actual";
-        const years = `${startYear} - ${endYear}`;
+        const years = startYear === endYear ? `${startYear}` : `${startYear} - ${endYear}`;
 
         return (
           <li>
@@ -98,6 +98,16 @@ const { work } = cv;
     color: #666;
     font-size: 0.9rem;
     line-height: 1.5;
+  }
+
+  @media print {
+    ul {
+      gap: 14px;
+    }
+
+    article {
+      break-inside: avoid;
+    }
   }
 
   time {

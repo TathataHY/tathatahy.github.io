@@ -23,7 +23,7 @@ const lang = getLangFromUrl(Astro.url);
   <body>
     <div class="grain-container">
       <div class="grain-overlay"></div>
-      <nav>
+      <nav class="no-print">
         <LanguageSelector />
       </nav>
       <slot />
@@ -149,6 +149,25 @@ const lang = getLangFromUrl(Astro.url);
 
     .no-print {
       display: none !important;
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm 14mm;
+    }
+
+    html,
+    body {
+      background: #fff !important;
+      color: #111 !important;
+    }
+
+    .grain-overlay {
+      display: none !important;
+    }
+
+    main {
+      padding: 0 !important;
     }
   }
 

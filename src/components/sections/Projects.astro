@@ -44,6 +44,19 @@ const cv = loadCV(lang);
     margin-inline: -16px;
   }
 
+  @media print {
+    ul {
+      margin-inline: 0;
+      gap: 0.5rem;
+    }
+
+    article {
+      padding: 10px 12px;
+      gap: 8px;
+      break-inside: avoid;
+    }
+  }
+
   article {
     border-radius: 8px;
     border: 1px solid #e0e0e0;

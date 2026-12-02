@@ -11,7 +11,7 @@ const { work } = cv;
 <Section title={lang === "en" ? "Work Experience" : "Experiencia laboral"}>
   <ul>
     {
-      work.map(({ name, startDate, endDate, position, summary, url }) => {
+      work.map(({ name, startDate, endDate, position, summary, highlights, url }) => {
         const startYear = new Date(startDate).getFullYear();
         const endYear =
           endDate != null
@@ -45,6 +45,11 @@ const { work } = cv;
               </header>
               <footer>
                 <p>{summary}</p>
+                {highlights?.length > 0 && (
+                  <ul class="highlights">
+                    {highlights.map((h) => <li>{h}</li>)}
+                  </ul>
+                )}
               </footer>
             </article>
           </li>
@@ -82,6 +87,13 @@ const { work } = cv;
     margin-bottom: 4px;
   }
 
+  .highlights {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-top: 6px;
+    gap: 4px;
+  }
+
   time {
     color: #555;
     font-size: 0.85rem;
@@ -90,7 +102,14 @@ const { work } = cv;
   @media (prefers-color-scheme: dark) {
     article a,
     article h4,
-    time {
+    .highlights {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-top: 6px;
+    gap: 4px;
+  }
+
+  time {
       color: #9f9f9f;
     }
   }

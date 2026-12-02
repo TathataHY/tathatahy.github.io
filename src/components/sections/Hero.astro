@@ -52,6 +52,7 @@ const printInfo = [email, phoneNumbers, linkedUrl].filter(Boolean).join(" • ")
     <div class="info">
       <h1>{name}</h1>
       <h2>{label}</h2>
+      {cv.basics.tagline && <p class="tagline">{cv.basics.tagline}</p>}
       <span>
         <WorldMap />
         {city}, {region}
@@ -134,6 +135,12 @@ const printInfo = [email, phoneNumbers, linkedUrl].filter(Boolean).join(" • ")
     font-weight: 500;
     font-size: 1.1rem;
     text-wrap: balance;
+  }
+
+  .tagline {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #333;
   }
 
   img {

@@ -1,29 +1,18 @@
 {
   "basics": {
     "name": "Andre Huaman Yovera",
-    "label": "Ingeniero Informático | Desarrollador Full Stack",
+    "label": "Ingeniero de Software Senior | Full Stack .NET",
     "image": "/andre-huaman-foto.jpg",
     "email": "andre.yovera1@gmail.com",
-    "phones": [
-      {
-        "number": "+56 985086050",
-        "country": "Chile",
-        "countryCode": "CL"
-      },
-      {
-        "number": "+51 922126520",
-        "country": "Perú",
-        "countryCode": "PE"
-      }
-    ],
+    "phones": [],
     "url": "https://tathatahy.github.io/",
-    "summary": "Soy Ingeniero de Software con 6 años de experiencia profesional en el desarrollo de soluciones tecnológicas, especializado en .NET, arquitecturas limpias y pruebas automatizadas. Durante este tiempo he trabajado en más de 5 empresas de software desarrollando sistemas de punta a punta aplicando buenas prácticas de arquitectura, testing y despliegue. Me apasiona la investigación y el desafío de aplicar tecnologías emergentes como inteligencia artificial, ciberseguridad, blockchain y ciencia de datos.",
+    "summary": "Soy Ingeniero de Software con más de 5 años de experiencia profesional en el desarrollo de soluciones tecnológicas, especializado en .NET, arquitecturas limpias y pruebas automatizadas. He desarrollado sistemas de punta a punta para clientes de los sectores aéreo, retail, transporte e infraestructura IT, trabajando de forma remota y aplicando buenas prácticas de arquitectura, testing y despliegue. Me apasiona la investigación y el desafío de aplicar tecnologías emergentes como inteligencia artificial, ciberseguridad, blockchain y ciencia de datos.",
     "location": {
       "address": "",
-      "postalCode": "15001",
-      "city": "Lima",
-      "countryCode": "PE",
-      "region": "Perú"
+      "postalCode": "",
+      "city": "Arica",
+      "countryCode": "CL",
+      "region": "Chile · Disponible para trabajo remoto"
     },
     "profiles": [
       {
@@ -45,74 +34,31 @@
   },
   "work": [
     {
-      "name": "R y M Ingenieros SAC",
-      "position": "Ingeniero de Software Senior | Desarrollo de Sistemas Móviles y Web",
-      "url": "https://www.rym.com.pe/",
-      "startDate": "2023-09-01",
-      "endDate": "2025-10-31",
-      "summary": "Lideré el desarrollo de soluciones tecnológicas para RYM Ingenieros, abarcando proyectos en Perú y Panamá. Desarrollo completo de aplicación móvil tipo Uber para mototaxis en Perú, utilizando .NET MAUI y Xamarin, incluyendo diseño de arquitectura escalable, interfaces intuitivas, geolocalización, mapas y algoritmos de rutas y tarifas.",
-      "highlights": [
-        "Desarrollo completo de aplicación móvil tipo Uber para mototaxis en Perú",
-        "Investigación y desarrollo de sistemas para el sector hotelero en Panamá",
-        "Diseño y desarrollo de sistemas para el sector naviero y portuario en Panamá",
-        "Gestión de proyectos tecnológicos de manera integral con metodologías ágiles"
-      ]
+      "name": "ONEUP",
+      "position": "Ingeniero de Software",
+      "url": "https://oneup-i.com/",
+      "startDate": "2021-01-02",
+      "endDate": null,
+      "summary": "Trabajo remoto para empresa de software de Lima desde 2021 (con una pausa en 2025). Desarrollo de soluciones integrales para empresas del sector aéreo y retail: aplicaciones web, móviles y de escritorio con .NET, ASP.NET y .NET MAUI, e-commerce de pasajes aéreos (Atsa Airlines), bitácoras de vuelo (eFTR StarPeru), web scraping e integración con SAP.",
+      "highlights": []
     },
     {
       "name": "AmazonTI",
-      "position": "Ingeniero de software",
+      "position": "Desarrollador de Software (proyecto freelance)",
       "url": "https://amazonti.com/",
-      "startDate": "2024-07-01",
-      "endDate": "2025-10-31",
-      "summary": "Como Ingeniero de Software en AmazonTI, lideré iniciativas de desarrollo dentro de una empresa especializada en infraestructura IT. Desarrollo de aplicaciones web, móviles y de escritorio para complementar los servicios de infraestructura de la empresa.",
-      "highlights": [
-        "Desarrollo de aplicaciones web, móviles y de escritorio",
-        "Implementación de soluciones de software personalizadas para clientes corporativos",
-        "Creación de herramientas de análisis de datos y web scraping",
-        "Participación en la expansión de la división de desarrollo de software"
-      ]
-    },
-    {
-      "name": "EVENTECH SpA",
-      "position": "Socio & Director de Tecnología",
-      "url": "https://eventech.cl/",
-      "startDate": "2024-10-01",
-      "endDate": "2025-03-01",
-      "summary": "Lideré la estrategia tecnológica y participé activamente en el desarrollo de software como consultora tecnológica. Planificación y arquitectura de soluciones tecnológicas integrales, implementación de soluciones basadas en inteligencia artificial y ciencia de datos.",
-      "highlights": [
-        "Planificación y arquitectura de soluciones tecnológicas integrales",
-        "Implementación de soluciones basadas en inteligencia artificial y ciencia de datos",
-        "Servicios de ciberseguridad y hacking ético para empresas",
-        "Creación de productos tecnológicos innovadores para postulación a fondos CORFO y SERCOTEC"
-      ]
-    },
-    {
-      "name": "ONEUP",
-      "position": "Ingeniero de software",
-      "url": "https://oneup-i.com/",
-      "startDate": "2021-01-02",
-      "endDate": "2025-10-31",
-      "summary": "Participé en el desarrollo de soluciones tecnológicas integrales para importantes empresas del sector aéreo y retail. Desarrollo de aplicaciones web, móviles y de escritorio usando tecnologías .NET, PHP y ASP.NET.",
-      "highlights": [
-        "Desarrollo de aplicaciones web, móviles y de escritorio usando tecnologías .NET, PHP y ASP.NET",
-        "Implementación de sistemas de e-commerce para venta de tickets aéreos",
-        "Desarrollo de soluciones de web scraping para recolección de datos estratégicos",
-        "Integración con sistemas SAP para gestión empresarial"
-      ]
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "summary": "Diseño y desarrollo de un sistema HelpDesk de gestión de tickets para una empresa de infraestructura IT, con .NET 9, Blazor Server, Clean Architecture, DDD, CQRS y SignalR: workflow automático de tickets, inventario IT, base de conocimientos y dashboard en tiempo real.",
+      "highlights": []
     },
     {
       "name": "R y M Ingenieros SAC",
-      "position": "Ingeniero de software",
+      "position": "Ingeniero de Software",
       "url": "https://www.rym.com.pe/",
       "startDate": "2023-01-01",
-      "endDate": "2023-09-01",
-      "summary": "Como Ingeniero de Software en RYM, lideré el desarrollo de una innovadora aplicación móvil tipo Uber para mototaxis en Perú, representando el primer proyecto tecnológico significativo de la empresa.",
-      "highlights": [
-        "Desarrollo completo de aplicación móvil utilizando tecnologías .NET MAUI (Xamarin)",
-        "Diseño e implementación de arquitectura de software escalable",
-        "Integración de sistemas de geolocalización y mapas",
-        "Desarrollo de algoritmos para cálculo de rutas y tarifas"
-      ]
+      "endDate": "2023-12-31",
+      "summary": "Lideré el desarrollo de Vamo.Pe, una aplicación móvil tipo Uber para mototaxis en Lima, primer proyecto tecnológico importante de la empresa. Diseño de arquitectura escalable con .NET MAUI (Xamarin), geolocalización con Google Maps, Firebase y algoritmos de cálculo de rutas y tarifas. App publicada en Google Play.",
+      "highlights": []
     }
   ],
   "volunteer": [],
@@ -339,12 +285,12 @@
   ],
   "languages": [
     {
-      "language": "Spanish",
-      "fluency": "Native speaker"
+      "language": "Español",
+      "fluency": "nativo"
     },
     {
-      "language": "English",
-      "fluency": "Advanced"
+      "language": "Inglés",
+      "fluency": "avanzado, preparando certificación C1"
     }
   ],
   "interests": [
@@ -390,7 +336,7 @@
         "SQL Server",
         "JWT"
       ],
-      "url": "https://lnkd.in/d48d_2cH"
+      "url": "https://github.com/TathataHY/RestaurantePro"
     },
     {
       "name": "VetCarePro - Sistema Integral de Gestión Veterinaria",

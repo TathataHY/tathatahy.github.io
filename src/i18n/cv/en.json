@@ -86,10 +86,10 @@
     {
       "institution": "Santo Tomás University",
       "url": "https://www.ipsantotomas.cl/carreras/ingenieria-en-informatica/",
-      "area": "Computer Engineering",
+      "area": "Computer Engineering (in progress, graduating 2027)",
       "studyType": "Engineering",
       "startDate": "2020-01-02",
-      "endDate": "2023-01-02",
+      "endDate": null,
       "score": "6.0",
       "courses": ["CISCO - Basic SQL"]
     },

@@ -86,10 +86,10 @@
     {
       "institution": "Universidad Santo Tomás",
       "url": "https://www.ipsantotomas.cl/carreras/ingenieria-en-informatica/",
-      "area": "Ingeniería en Informática",
+      "area": "Ingeniería en Informática (en curso, titulación 2027)",
       "studyType": "Ingeniería",
       "startDate": "2020-01-02",
-      "endDate": "2023-01-02",
+      "endDate": null,
       "score": "6.0",
       "courses": ["CISCO - Basic SQL"]
     },

@@ -12,9 +12,9 @@ const { education } = cv;
   <ul>
     {
       education.map(({ institution, startDate, endDate, area, url }) => {
-        const startYear = new Date(startDate).getFullYear();
+        const startYear = new Date(startDate).getUTCFullYear();
         const endYear =
-          endDate != null ? new Date(endDate).getFullYear() : lang === "en" ? "Present" : "Actual";
+          endDate != null ? new Date(endDate).getUTCFullYear() : lang === "en" ? "Present" : "Actual";
         const years = `${startYear} - ${endYear}`;
 
         return (

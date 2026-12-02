@@ -12,10 +12,10 @@ const { work } = cv;
   <ul>
     {
       work.map(({ name, startDate, endDate, position, summary, highlights, url }) => {
-        const startYear = new Date(startDate).getFullYear();
+        const startYear = new Date(startDate).getUTCFullYear();
         const endYear =
           endDate != null
-            ? new Date(endDate).getFullYear()
+            ? new Date(endDate).getUTCFullYear()
             : lang === "en"
               ? "Present"
               : "Actual";
@@ -63,7 +63,7 @@ const { work } = cv;
   ul {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 28px;
   }
 
   article a {
@@ -89,9 +89,15 @@ const { work } = cv;
 
   .highlights {
     list-style: disc;
-    padding-left: 1.25rem;
-    margin-top: 6px;
-    gap: 4px;
+    padding-left: 1.1rem;
+    margin-top: 4px;
+    gap: 2px;
+  }
+
+  .highlights li {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
   }
 
   time {
@@ -102,15 +108,12 @@ const { work } = cv;
   @media (prefers-color-scheme: dark) {
     article a,
     article h4,
-    .highlights {
-    list-style: disc;
-    padding-left: 1.25rem;
-    margin-top: 6px;
-    gap: 4px;
-  }
-
-  time {
+    time {
       color: #9f9f9f;
+    }
+
+    .highlights li {
+      color: #ccc;
     }
   }
 </style>

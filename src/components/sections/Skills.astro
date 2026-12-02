@@ -6,21 +6,77 @@ import { getLangFromUrl } from "@/i18n/utils";
 const lang = getLangFromUrl(Astro.url);
 const cv = loadCV(lang);
 const { skills } = cv;
+const skillGroups = (cv as any).skillGroups as { name: string; keywords: string[] }[] | undefined;
 ---
 
 <Section title={lang === "en" ? "Skills" : "Habilidades"}>
-  <ul>
-    {
-      skills.map(({ name }) => (
-        <li>
-          <span>{name}</span>
-        </li>
-      ))
-    }
-  </ul>
+  {
+    skillGroups?.length ? (
+      <dl>
+        {skillGroups.map(({ name, keywords }) => (
+          <div class="group">
+            <dt>{name}</dt>
+            <dd>
+              <ul>
+                {keywords.map((k) => (
+                  <li>
+                    <span>{k}</span>
+                  </li>
+                ))}
+              </ul>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    ) : (
+      <ul>
+        {skills.map(({ name }) => (
+          <li>
+            <span>{name}</span>
+          </li>
+        ))}
+      </ul>
+    )
+  }
 </Section>
 
 <style>
+  dl {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .group {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 8px;
+    align-items: baseline;
+  }
+
+  dt {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #444;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  @media (max-width: 600px) {
+    .group {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    dt {
+      color: #9f9f9f;
+    }
+  }
+
   ul {
     display: inline-flex;
     flex-wrap: wrap;

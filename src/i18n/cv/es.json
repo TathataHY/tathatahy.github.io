@@ -7,7 +7,7 @@
     "phones": [],
     "url": "https://tathatahy.github.io/",
     "tagline": "5+ años · Sistemas en producción para aerolíneas (StarPeru, Atsa Airlines) · Fundador de RestaurantePro",
-    "summary": "Soy Ingeniero de Software con más de 5 años de experiencia profesional en el desarrollo de soluciones tecnológicas, especializado en .NET, arquitecturas limpias y pruebas automatizadas. He desarrollado sistemas de punta a punta para clientes de los sectores aéreo, retail, transporte e infraestructura IT, trabajando de forma remota y aplicando buenas prácticas de arquitectura, testing y despliegue. Me apasiona la investigación y el desafío de aplicar tecnologías emergentes como inteligencia artificial, ciberseguridad, blockchain y ciencia de datos.",
+    "summary": "Ingeniero de Software especializado en .NET, con más de 5 años construyendo sistemas de punta a punta para aerolíneas, retail e infraestructura IT. Fuerte en Clean Architecture, pruebas automatizadas y apps multiplataforma con .NET MAUI y Blazor.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -40,11 +40,9 @@
       "url": "https://github.com/TathataHY/RestaurantePro",
       "startDate": "2025-01-30",
       "endDate": null,
-      "summary": "Diseño y desarrollo de una suite de 3 aplicaciones para la gestión de restaurantes, preparando su lanzamiento comercial.",
+      "summary": "Suite de 3 apps para restaurantes, preparando su lanzamiento comercial.",
       "highlights": [
-        "App móvil para meseros (.NET MAUI), panel administrativo (Blazor) y web pública para clientes (Blazor), sobre .NET 9.",
-        "Clean Architecture y CQRS, comunicación en tiempo real con SignalR, SQL Server y autenticación JWT.",
-        "Producto completo de punta a punta: documentación de procesos, beta móvil y modelo de negocio."
+        "App móvil para meseros (.NET MAUI), panel admin y web pública (Blazor) sobre .NET 9, con Clean Architecture, CQRS y SignalR."
       ]
     },
     {
@@ -53,11 +51,11 @@
       "url": "https://oneup-i.com/",
       "startDate": "2021-01-02",
       "endDate": null,
-      "summary": "Desarrollo remoto para empresa de software de Lima, a cargo de sistemas de clientes del sector aéreo y retail (con una pausa en 2025).",
+      "summary": "Desarrollo remoto para empresa de software de Lima (pausa en 2025).",
       "highlights": [
-        "Atsa Airlines: desarrollo de su ecosistema completo de sistemas, incluyendo sitio web, venta de pasajes en línea y sistemas internos (.NET, ASP.NET Core, SQL Server).",
-        "eFTR StarPeru: bitácoras de vuelo electrónicas con app móvil nativa (.NET MAUI), usada por la flota de la aerolínea y publicada en App Store.",
-        "Web scraping y análisis de datos para información estratégica, e integración con SAP."
+        "Atsa Airlines: ecosistema completo de la aerolínea (web, venta de pasajes en línea y sistemas internos).",
+        "eFTR StarPeru: bitácoras de vuelo en app nativa .NET MAUI, usada por la flota (App Store).",
+        "Web scraping, análisis de datos e integración con SAP."
       ]
     },
     {
@@ -66,10 +64,9 @@
       "url": "https://amazonti.com/",
       "startDate": "2025-01-01",
       "endDate": "2025-12-31",
-      "summary": "Diseño y desarrollo de un sistema HelpDesk para una empresa de infraestructura IT, actualmente en marcha blanca.",
+      "summary": "Sistema HelpDesk para empresa de infraestructura IT, en marcha blanca.",
       "highlights": [
-        "Arquitectura con .NET 9, Blazor Server, Clean Architecture, DDD y CQRS, con versionamiento progresivo (V1/V2/V3).",
-        "Workflow automático de tickets, inventario IT, base de conocimientos y dashboard en tiempo real con SignalR."
+        ".NET 9, Blazor, Clean Architecture, DDD, CQRS y SignalR: tickets, inventario IT y dashboard en tiempo real."
       ]
     },
     {
@@ -78,10 +75,9 @@
       "url": "https://www.rym.com.pe/",
       "startDate": "2023-01-01",
       "endDate": "2023-12-31",
-      "summary": "Lideré el desarrollo de Vamo.Pe, MVP de una app tipo Uber para mototaxis en Lima y primer proyecto tecnológico de la empresa.",
+      "summary": "MVP de app tipo Uber para mototaxis en Lima (no llegó a producción).",
       "highlights": [
-        "Arquitectura móvil multiplataforma con .NET MAUI (Xamarin) y Firebase.",
-        "Geolocalización con Google Maps y algoritmos de cálculo de rutas y tarifas."
+        ".NET MAUI, Google Maps, Firebase y algoritmos de rutas y tarifas."
       ]
     }
   ],
@@ -122,6 +118,49 @@
     }
   ],
   "publications": [],
+  "skillGroups": [
+    {
+      "name": "Backend",
+      "keywords": [
+        "C#",
+        ".NET 8/9",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "SQL Server",
+        "Node.js / NestJS"
+      ]
+    },
+    {
+      "name": "Frontend & Mobile",
+      "keywords": [
+        "Blazor",
+        ".NET MAUI (Xamarin)",
+        "WinUI 3",
+        "Angular",
+        "React / Next.js",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "Arquitectura y calidad",
+      "keywords": [
+        "Clean Architecture",
+        "DDD",
+        "CQRS / MediatR",
+        "SignalR",
+        "xUnit / Moq"
+      ]
+    },
+    {
+      "name": "Herramientas",
+      "keywords": [
+        "Git",
+        "Docker",
+        "Azure",
+        "Python"
+      ]
+    }
+  ],
   "skills": [
     {
       "name": ".NET",
@@ -330,29 +369,23 @@
   "references": [],
   "projects": [
     {
-      "name": "RestaurantePro - Sistema Integral de Gestión para Restaurantes",
+      "name": "RestaurantePro",
       "isActive": true,
-      "description": "Mi emprendimiento propio: suite de 3 aplicaciones para restaurantes con .NET 9: app móvil para meseros (.NET MAUI), panel administrativo (Blazor) y web pública para clientes (Blazor).",
+      "description": "Suite de 3 apps para restaurantes. Emprendimiento propio.",
       "highlights": [
         ".NET 9",
         "MAUI",
         "Blazor",
-        "Clean Architecture",
-        "CQRS",
-        "SignalR",
-        "SQL Server",
-        "JWT"
+        "SignalR"
       ],
       "url": "https://github.com/TathataHY/RestaurantePro"
     },
     {
       "name": "eFTR StarPeru",
       "isActive": true,
-      "description": "Bitácoras de vuelo electrónicas con app móvil nativa, usada por la flota de StarPeru.",
+      "description": "Bitácoras de vuelo electrónicas usadas por la flota de StarPeru.",
       "highlights": [
-        ".NET",
-        "MAUI",
-        "C#",
+        ".NET MAUI",
         "SQLite",
         "SQL Server"
       ],
@@ -361,75 +394,37 @@
     {
       "name": "Atsa Airlines",
       "isActive": true,
-      "description": "Ecosistema completo de la aerolínea: sitio web, venta de pasajes en línea y sistemas internos.",
+      "description": "Web, venta de pasajes en línea y sistemas internos.",
       "highlights": [
-        ".NET",
-        "ASP.NET",
-        "C#",
+        "ASP.NET Core",
         "Web APIs",
         "SQL Server"
       ],
       "url": "https://www.atsaairlines.com/"
     },
     {
-      "name": "Sistema HelpDesk - Gestión de Tickets y Soporte Técnico",
+      "name": "Sistema HelpDesk",
       "isActive": true,
-      "description": "Sistema de gestión de tickets y mesa de ayuda con .NET 9 (Clean Architecture, DDD, CQRS): workflow automático, inventario IT, base de conocimientos y dashboard en tiempo real. En marcha blanca.",
+      "description": "Mesa de ayuda con tickets, inventario IT y dashboard en tiempo real.",
       "highlights": [
         ".NET 9",
-        "Blazor Server",
-        "Clean Architecture",
-        "CQRS",
+        "Blazor",
         "DDD",
-        "MediatR",
-        "SignalR",
-        "xUnit"
+        "CQRS"
       ],
       "url": "https://lnkd.in/d48d_2cH",
       "company": "AmazonTI"
     },
     {
-      "name": "VetCarePro - Sistema Integral de Gestión Veterinaria",
+      "name": "VetCarePro",
       "isActive": true,
-      "description": "Sistema de escritorio para clínicas veterinarias, desarrollado y vendido a una clínica: gestión de pacientes, control de inventario, recordatorios automáticos y POS integrado.",
+      "description": "Sistema para clínicas veterinarias, vendido a una clínica.",
       "highlights": [
-        ".NET 8",
         "WinUI 3",
-        "Entity Framework Core",
-        "SQL Server",
-        "MVVM",
-        "xUnit",
-        "Moq"
+        "EF Core",
+        "xUnit"
       ],
       "url": "https://lnkd.in/d48d_2cH"
-    },
-    {
-      "name": "Vamo.Pe - Aplicación de Mototaxis",
-      "isActive": false,
-      "description": "MVP de app tipo Uber para mototaxis en Lima, con geolocalización, mapas y algoritmos de rutas y tarifas. No llegó a producción.",
-      "highlights": [
-        ".NET",
-        "MAUI",
-        "C#",
-        "Google Maps",
-        "Firebase"
-      ],
-      "url": ""
-    },
-    {
-      "name": "Sistema de Web Scraping para Datos de Farmacias",
-      "isActive": true,
-      "description": "Sistema automatizado para recopilar datos de farmacias desde sitios web con análisis de datos.",
-      "highlights": [
-        ".NET",
-        "Web API",
-        "C#",
-        "Python",
-        "Java",
-        "Selenium",
-        "Linux"
-      ],
-      "url": ""
     }
   ]
 }

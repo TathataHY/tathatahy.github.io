@@ -377,7 +377,7 @@
     {
       "name": "VetCarePro - Comprehensive Veterinary Management System",
       "isActive": true,
-      "description": "Enterprise system for comprehensive veterinary clinic management, focused on optimizing processes and improving the experience of both medical staff and clients. Includes patient management, inventory control, automatic reminders and integrated POS.",
+      "description": "Desktop system for veterinary clinics, built and sold to a clinic: patient management, inventory control, automatic reminders and integrated POS.",
       "highlights": [
         ".NET 8",
         "WinUI 3",

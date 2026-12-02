@@ -378,7 +378,7 @@
     {
       "name": "VetCarePro - Sistema Integral de Gestión Veterinaria",
       "isActive": true,
-      "description": "Sistema empresarial para la gestión integral de clínicas veterinarias, enfocado en optimizar procesos y mejorar la experiencia tanto del personal médico como de los clientes. Incluye gestión de pacientes, control de inventario, recordatorios automáticos y POS integrado.",
+      "description": "Sistema de escritorio para clínicas veterinarias, desarrollado y vendido a una clínica: gestión de pacientes, control de inventario, recordatorios automáticos y POS integrado.",
       "highlights": [
         ".NET 8",
         "WinUI 3",

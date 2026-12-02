@@ -35,6 +35,19 @@
   },
   "work": [
     {
+      "name": "RestaurantePro",
+      "position": "Founder & Developer (own venture)",
+      "url": "https://github.com/TathataHY/RestaurantePro",
+      "startDate": "2025-01-30",
+      "endDate": null,
+      "summary": "Designing and building a 3-app suite for restaurant management, preparing its commercial launch.",
+      "highlights": [
+        "Mobile app for waiters (.NET MAUI), admin dashboard (Blazor) and public customer website (Blazor), on .NET 9.",
+        "Clean Architecture and CQRS, real-time communication with SignalR, SQL Server and JWT authentication.",
+        "End-to-end product ownership: process documentation, mobile beta and business model."
+      ]
+    },
+    {
       "name": "ONEUP",
       "position": "Software Engineer",
       "url": "https://oneup-i.com/",

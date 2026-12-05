@@ -62,8 +62,8 @@
       "name": "AmazonTI",
       "position": "Desarrollador de Software (proyecto freelance)",
       "url": "https://amazonti.com/",
-      "startDate": "2025-01-01",
-      "endDate": "2025-12-31",
+      "startDate": "2024-07-01",
+      "endDate": "2025-10-31",
       "summary": "Sistema HelpDesk para empresa de infraestructura IT, en marcha blanca.",
       "highlights": [
         ".NET 9, Blazor, Clean Architecture, DDD, CQRS y SignalR: tickets, inventario IT y dashboard en tiempo real."
@@ -74,7 +74,7 @@
       "position": "Ingeniero de Software",
       "url": "https://www.rym.com.pe/",
       "startDate": "2023-01-01",
-      "endDate": "2023-12-31",
+      "endDate": "2023-09-30",
       "summary": "MVP de app tipo Uber para mototaxis en Lima (no llegó a producción).",
       "highlights": [
         ".NET MAUI, Google Maps, Firebase y algoritmos de rutas y tarifas."

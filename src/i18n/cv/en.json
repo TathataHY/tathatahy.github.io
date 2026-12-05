@@ -62,8 +62,8 @@
       "name": "AmazonTI",
       "position": "Software Developer (freelance project)",
       "url": "https://amazonti.com/",
-      "startDate": "2025-01-01",
-      "endDate": "2025-12-31",
+      "startDate": "2024-07-01",
+      "endDate": "2025-10-31",
       "summary": "HelpDesk system for an IT infrastructure company, in pilot.",
       "highlights": [
         ".NET 9, Blazor, Clean Architecture, DDD, CQRS and SignalR: tickets, IT inventory and real-time dashboard."
@@ -74,7 +74,7 @@
       "position": "Software Engineer",
       "url": "https://www.rym.com.pe/",
       "startDate": "2023-01-01",
-      "endDate": "2023-12-31",
+      "endDate": "2023-09-30",
       "summary": "Uber-style mototaxi app MVP for Lima (did not reach production).",
       "highlights": [
         ".NET MAUI, Google Maps, Firebase and route and fare algorithms."

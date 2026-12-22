@@ -127,6 +127,7 @@
         "ASP.NET Core",
         "Entity Framework Core",
         "SQL Server",
+        "PostgreSQL",
         "Node.js / NestJS"
       ]
     },
@@ -285,6 +286,17 @@
         "Almacenamiento de Datos",
         "Backend",
         "Entity Framework"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Intermedio",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend",
+        "Modelado Relacional"
       ]
     },
     {

@@ -90,7 +90,7 @@
       "studyType": "Ingeniería",
       "startDate": "2020-01-02",
       "endDate": null,
-      "score": "6.0",
+      "score": "5.8",
       "courses": ["CISCO - Basic SQL"]
     },
     {
@@ -247,12 +247,12 @@
     },
     {
       "name": "Node.js",
-      "level": "Avanzado",
+      "level": "Intermedio",
       "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
     },
     {
       "name": "NestJS",
-      "level": "Avanzado",
+      "level": "Intermedio",
       "keywords": [
         "Backend",
         "Node.js",
@@ -263,19 +263,18 @@
     },
     {
       "name": "Java",
-      "level": "Avanzado",
+      "level": "Intermedio",
       "keywords": [
         "Backend",
         "Java",
-        "Spring Boot",
-        "Spring Security",
-        "Spring"
+        "Web Scraping",
+        "Scripts"
       ]
     },
     {
       "name": "Python",
-      "level": "Avanzado",
-      "keywords": ["Backend", "Python", "Django", "Flask", "API REST", "Data Science"]
+      "level": "Intermedio",
+      "keywords": ["Backend", "Python", "Web Scraping", "Scripts", "Automatización"]
     },
     {
       "name": "SQL Server",
@@ -339,22 +338,20 @@
     },
     {
       "name": "Docker",
-      "level": "Avanzado",
+      "level": "Básico",
       "keywords": [
-        "Virtualización",
         "Contenedores",
         "Despliegue",
-        "Orquestación"
+        "Dockerfile"
       ]
     },
     {
       "name": "Azure",
-      "level": "Intermedio",
+      "level": "Básico",
       "keywords": [
         "Cloud Computing",
         "Microsoft Azure",
-        "Servicios en la Nube",
-        "DevOps"
+        "AZ-900"
       ]
     }
   ],
@@ -365,7 +362,7 @@
     },
     {
       "language": "Inglés",
-      "fluency": "avanzado, preparando certificación C1"
+      "fluency": "intermedio (B2), mejorando hacia C1"
     }
   ],
   "interests": [

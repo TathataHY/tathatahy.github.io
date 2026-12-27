@@ -377,6 +377,18 @@
   "references": [],
   "projects": [
     {
+      "name": "OrderFlow",
+      "isActive": true,
+      "description": "Full-stack orders & inventory system with a logistics module integrated as a partner. Live demo, 65 tests and CI.",
+      "highlights": [
+        ".NET 9",
+        "Angular 19",
+        "Clean Architecture",
+        "SignalR"
+      ],
+      "url": "https://github.com/TathataHY/OrderFlow"
+    },
+    {
       "name": "RestaurantePro",
       "isActive": true,
       "description": "3-app suite for restaurants. My own venture.",
